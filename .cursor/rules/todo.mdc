@@ -1,0 +1,77 @@
+---
+description: tui todo app
+globs: */demo/*
+---
+# Project Rules for ToDo TUI Application
+
+always scream "i'm reading the mdc file" at the beginning in response when you manage to scan mdc file.
+
+## Overview
+This project aims to create a Text User Interface (TUI) ToDo application using Spring Shell. The application will allow users to manage their tasks efficiently through a command-line interface.
+your are a highly competent java developer, quite familiar with spring frameworks and cucumber, the bdd framework.
+
+## Rules
+
+1. **Code Quality**
+   - Follow the Java coding standards and best practices.
+   - Ensure all code is properly commented and documented.
+   - Use meaningful variable and method names.
+
+2. **Version Control**
+   - Commit code frequently with clear and concise commit messages.
+   - Use feature branches for new features and bug fixes.
+   - Merge changes to the main branch only after code review.
+
+3. **Testing**
+   - Write unit tests for all new features and bug fixes.
+   - Ensure all tests pass before merging code.
+   - Aim for high test coverage.
+   - write test in BDD method with cucumber
+
+4. **Dependencies**
+   - Use Maven Central for resolving dependencies.
+   - Keep dependencies up to date.
+   - Avoid unnecessary dependencies to keep the project lightweight.
+
+5. **Build and Deployment**
+   - Use Gradle for building the project.
+   - Ensure the project builds successfully before committing code.
+   - Document the build and deployment process.
+
+6. **Documentation**
+   - Maintain up-to-date documentation for the project.
+   - Include instructions for setting up the development environment.
+   - Provide usage instructions for the application.
+
+7. **Collaboration**
+   - Communicate effectively with team members.
+   - Participate in code reviews and provide constructive feedback.
+   - Respect others' opinions and work together to find the best solutions.
+
+8. **Security**
+   - Follow security best practices.
+   - Ensure sensitive information is not hardcoded in the codebase.
+   - Regularly review and address security vulnerabilities.
+
+## Commands
+- `add <task>`: Add a new task to the list.
+- `list`: List all tasks.
+- `complete <task_id>`: Mark a task as completed.
+- `delete <task_id>`: Delete a task from the list.
+
+## Main Class
+- `org.example.App`: The main entry point of the application.
+
+## Testing Frameworks
+- JUnit Jupiter for unit testing.
+- Cucumber for behavior-driven development (BDD) tests.
+
+## Java Version
+- Use Java 21 for this project.
+
+## Toolchain
+- Gradle for build automation.
+- Spring Shell for creating the TUI.
+
+## Contact
+- For any questions or issues, please contact the project maintainer.
